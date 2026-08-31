@@ -1,0 +1,6 @@
+{
+  "name": "성남종합운동장 통합 분실물 센터",
+  "description": "성남종합운동장(주경기장, 실내체육관, 보조구장 등) 습득 분실물 실시간 검색 및 관리자 등록, 민감정보 블러 처리, 통계 대시보드 시스템",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
